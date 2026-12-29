@@ -316,3 +316,12 @@ Version V4.13
 
 - Valeurs lues dans Solar Assistant : `pv_power`, `battery_state_of_charge` et `battery_power` (+ charge / - décharge), dans `total`, sinon dans `inverter_1` puis `battery_1`
 - Le réseau reste celui mesuré par le F1ATB ; la maison est calculée (solaire + réseau - batterie)
+
+## 4.0 - 25-11-2026 (complétée le 29-12-2026)
+Version V4.14
+
+- Options → Solar Assistant : nouveau bouton **« ℹ Aide Solar Assistant »** : quoi cocher, laisser vides les topics de « Production PV », source « Solar Assistant » dans le bloc Batterie, vérification dans les logs et explication des erreurs (mot de passe refusé, injoignable, 404)
+- Après l'enregistrement de Solar Assistant ou de la page Flux Orkel-ioT, retour sur la page Options (avant : page introuvable)
+- Panneaux branchés sur la batterie (Zendure à entrées PV, Izypower en lecture locale) : envoyés par **Orkel-ioT V2.0.7** (champ « pvb » du message orkel-iot/etat), à part de la production
+- Page **Flux Orkel-ioT** : nouvelle tuile jaune **« PV BATTERIE »** en bas, entre la batterie et le ballon, avec des points animés des panneaux vers la batterie. Elle n'apparaît que si Orkel-ioT envoie l'info : sans panneaux sur la batterie, la page ne change pas
+- **Accueil** : petit texte jaune **« PV 350W »** sous la pile de la batterie, quand les panneaux produisent (batterie « Orkel-ioT (automatique) » affichée sur l'accueil)
